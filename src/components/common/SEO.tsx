@@ -5,7 +5,7 @@ type SEOProps = {
   description?: string
   image?: string
   url?: string
-  type?: 'website' | 'article' | 'music.song'
+  type?: 'website' | 'article' | 'music.song' | 'music.album'
 }
 
 export default function SEO({

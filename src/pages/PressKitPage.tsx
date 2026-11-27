@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import PressKitLiveImage1 from '../assets/liveimage/DSC05223.jpg'
 import PressKitLiveImage2 from '../assets/liveimage/DSC05485.jpg'
 import PressKitLiveImage3 from '../assets/liveimage/DSC05537.jpg'
@@ -28,6 +29,9 @@ export default function PressKitPage() {
         <div className="container padding-top">
           <div className="press-kit-header">
             <h1 className="anchor-title">press kit</h1>
+            <Link className="merch-product-button" to="/press/fate">
+              CLICK HERE FOR FATE EP PRESS KIT
+            </Link>
           </div>
 
           <div className="press-kit-main" aria-label="Press kit main image">

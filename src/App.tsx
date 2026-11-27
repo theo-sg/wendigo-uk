@@ -3,6 +3,7 @@ import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import HomeSections from './components/home/HomeSections'
 import PageShell from './components/layout/PageShell'
 import SongPageSkeleton from './components/common/SongPageSkeleton'
+import { ALBUMS } from './constants/albums'
 import { trackPageView } from './utils/analytics'
 
 import './App.css'
@@ -12,6 +13,7 @@ const PressKitPage = lazy(() => import('./pages/PressKitPage'))
 const TechRiderPage = lazy(() => import('./pages/TechRiderPage'))
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'))
 const FatePressPage = lazy(() => import('./pages/FatePressPage'))
+const AlbumMusicPage = lazy(() => import('./pages/AlbumMusicPage'))
 
 function App() {
   const location = useLocation()
@@ -57,6 +59,14 @@ function App() {
         <Route path="/home" element={<Navigate to="/" replace />} />
         <Route path="/music/xvi" element={<Navigate to="/music/tower" replace />} />
         <Route path="/tower" element={<Navigate to="/music/tower" replace />} />
+        <Route
+          path="/music/fate"
+          element={
+            <PageShell includeFooter>
+              <AlbumMusicPage album={ALBUMS.fate} />
+            </PageShell>
+          }
+        />
         <Route
           path="/music/:slug"
           element={

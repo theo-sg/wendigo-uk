@@ -21,15 +21,47 @@ export const EXTERNAL_LINKS = {
   instagramPosts: {
     camdenAssembly: 'https://www.instagram.com/p/DVtfJwyjWfu',
     offTheCuff: 'https://www.instagram.com/p/DNg7TnXou1T',
+    debutEp: 'https://www.instagram.com/p/DgM84vbjR1o/?img_index=1',
+    firstBrightonShow: 'https://www.instagram.com/p/DdRi2fBDY_r/?img_index=1',
+    jamMerchants: 'https://www.instagram.com/p/DbitVqBjf23/?img_index=1',
+  },
+  instagramPostEmbeds: {
+    debutEp: 'https://www.instagram.com/p/DgM84vbjR1o/embed',
+    firstBrightonShow: 'https://www.instagram.com/p/DdRi2fBDY_r/embed',
+    jamMerchants: 'https://www.instagram.com/p/DbitVqBjf23/embed',
   },
   press: {
     voxwaveArticle:
       'https://voxwavemag.com/2026/03/06/a-stare-that-hits-hard-wendigos-music-should-feel-like-a-kubrick-stare-and-they-mean-it/',
     voxwaveImage:
       'https://voxwavemag.com/wp-content/uploads/2026/03/captura-de-pantalla-2026-03-04-171343.png',
+    towerReview: 'https://www.rock-fueguino.com.ar/grungylikethis/index.php?ver=3892',
+  },
+  albums: {
+    fate: {
+      spotify: 'https://open.spotify.com/album/0dJyDLhKh3ly6rADsuBaG2?si=2L3jRA-ST5Ky-t6m700agQ',
+      spotifyEmbed: 'https://open.spotify.com/embed/album/0dJyDLhKh3ly6rADsuBaG2?utm_source=generator&theme=0',
+      bandcamp: 'https://wendigo-uk.bandcamp.com/album/fate',
+      bandcampEmbed:
+        'https://bandcamp.com/EmbeddedPlayer/v=2/album=2034850404/size=large/bgcol=0b0b0b/linkcol=ffffff/tracklist=false/artwork=small/',
+    },
   },
   assets: {},
   tracks: {
+    crescentMoon: {
+      spotify: 'https://open.spotify.com/track/5eKZipVeiudh3TetfBIhIY',
+      spotifyEmbed: 'https://open.spotify.com/embed/track/5eKZipVeiudh3TetfBIhIY?utm_source=generator&theme=0',
+      bandcamp: 'https://wendigo-uk.bandcamp.com/track/crescent-moon',
+      bandcampEmbed:
+        'https://bandcamp.com/EmbeddedPlayer/v=2/track=3648646201/size=large/bgcol=0b0b0b/linkcol=ffffff/tracklist=false/artwork=small/',
+    },
+    allSeeingEye: {
+      spotify: 'https://open.spotify.com/track/6AHnxtmzlqJYQAj95oXxXo',
+      spotifyEmbed: 'https://open.spotify.com/embed/track/6AHnxtmzlqJYQAj95oXxXo?utm_source=generator&theme=0',
+      bandcamp: 'https://wendigo-uk.bandcamp.com/track/all-seeing-eye',
+      bandcampEmbed:
+        'https://bandcamp.com/EmbeddedPlayer/v=2/track=2111104988/size=large/bgcol=0b0b0b/linkcol=ffffff/tracklist=false/artwork=small/',
+    },
     xxii: {
       spotify: 'https://open.spotify.com/track/6ZFQFPBkSi6qdJTUIaqan0?si=e3aa641b51df4607',
       spotifyEmbed: 'https://open.spotify.com/embed/track/6ZFQFPBkSi6qdJTUIaqan0?utm_source=generator&theme=0',

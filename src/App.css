@@ -482,7 +482,7 @@ a:hover {
   width: min(300px, 82%);
 }
 
-.new-song-presave {
+.new-song-stream {
   width: min(240px, 72%);
 }
 
@@ -571,10 +571,52 @@ a:hover {
   background: var(--site-hover-accent);
 }
 
+.music-release-card {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
 .music-song-cover {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+.album-cover {
+  width: min(420px, 82%);
+  margin-bottom: clamp(1rem, 3vw, 2rem);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.album-page-section {
+  background-color: #000;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-size: 100% 100%, cover;
+}
+
+.album-page-section .container.padding-top {
+  gap: 0.85rem;
+}
+
+.album-page-embed-wrap {
+  width: min(900px, 92%);
+  margin-top: 1.5rem;
+}
+
+.bandcamp-album-embed {
+  display: block;
+  width: 100%;
+  height: 120px;
+  border: 0;
+}
+
+.album-tracklist {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: min(980px, 100%);
+  padding: clamp(4rem, 8vw, 6rem) clamp(1rem, 3vw, 2rem);
 }
 
 .song-page-section.song-page-cologne {
@@ -595,6 +637,11 @@ a:hover {
 
 .song-page-section.song-page-krakensbane {
   background: linear-gradient(to bottom, #ce0800 0%, #000 100%);
+}
+
+.song-page-section.song-page-crescent-moon,
+.song-page-section.song-page-all-seeing-eye {
+  background: linear-gradient(to bottom, #302a30 0%, #000 100%);
 }
 
 .song-page-title-amador {
@@ -623,16 +670,15 @@ a:hover {
   width: 100%;
 }
 
+.song-page-bandcamp-wrap .embed-frame-wrap {
+  margin-top: 0;
+}
+
 .song-bandcamp-embed {
   display: block;
   width: 100%;
   height: 120px;
   border: 0;
-}
-
-.song-bandcamp-fallback {
-  margin: 0.55rem 0 0;
-  text-align: center;
 }
 
 .song-lyrics-section {
@@ -817,14 +863,6 @@ a:hover {
   text-align: left;
 }
 
-.news-blog-kicker {
-  margin: 0;
-  color: rgba(255, 255, 255, 0.66);
-  font-size: 0.78rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
 .news-blog-title {
   margin: 0.6rem 0 0;
   color: #fff;
@@ -841,7 +879,8 @@ a:hover {
   font-weight: var(--site-copy-weight);
 }
 
-.news-instagram-wrap {
+.news-instagram-wrap,
+.news-video-wrap {
   width: min(540px, 100%);
   margin: 1rem auto 0;
   border: 1px solid rgba(255, 255, 255, 0.15);
@@ -1356,7 +1395,7 @@ a:hover {
     width: min(300px, 82%);
   }
 
-  .new-song-presave {
+  .new-song-stream {
     width: min(240px, 72%);
   }
 

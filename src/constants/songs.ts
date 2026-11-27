@@ -2,6 +2,8 @@ import SongCoverCologne from '../assets/coverimage/cologne.jpg'
 import SongCoverKrakensbane from '../assets/coverimage/krakensbane.jpg'
 import SongCoverTower from '../assets/coverimage/tower.jpg'
 import SongCoverXXII from '../assets/coverimage/xxii.jpg'
+import SongCoverCrescentMoon from '../assets/coverimage/crescentmoon.jpg'
+import SongCoverAllSeeingEye from '../assets/coverimage/allseeingeye.jpg'
 import { EXTERNAL_LINKS } from './links'
 
 export type SongSlug = 'xxii' | 'cologne' | 'krakensbane' | 'tower' | 'crescent-moon' | 'all-seeing-eye'
@@ -16,10 +18,12 @@ export type SongPageData = {
   title: string
   themeClassName: string
   cover: string
+  spotifyUrl?: string
   spotifyEmbed?: string
   youtubeEmbeds?: SongVideo[]
   bandcampEmbed?: string
   bandcampUrl?: string
+  audioSrc?: string
   lyrics?: string
   hidden?: boolean
 }
@@ -30,6 +34,7 @@ export const SONGS: Record<SongSlug, SongPageData> = {
     title: 'xxii',
     themeClassName: 'song-page-xxii',
     cover: SongCoverXXII,
+    spotifyUrl: EXTERNAL_LINKS.tracks.xxii.spotify,
     spotifyEmbed: EXTERNAL_LINKS.tracks.xxii.spotifyEmbed,
     youtubeEmbeds: [{ src: EXTERNAL_LINKS.tracks.xxii.youtubeEmbed, title: 'XXII official video' }],
     bandcampEmbed: EXTERNAL_LINKS.tracks.xxii.bandcampEmbed,
@@ -54,6 +59,7 @@ golden boy who can do no wrong`,
     title: 'cologne',
     themeClassName: 'song-page-cologne',
     cover: SongCoverCologne,
+    spotifyUrl: EXTERNAL_LINKS.tracks.cologne.spotify,
     spotifyEmbed: EXTERNAL_LINKS.tracks.cologne.spotifyEmbed,
     youtubeEmbeds: [{ src: EXTERNAL_LINKS.tracks.cologne.youtubeEmbed, title: 'Cologne video' }],
     bandcampEmbed: EXTERNAL_LINKS.tracks.cologne.bandcampEmbed,
@@ -111,6 +117,7 @@ we won't make it out of cologne`,
     title: 'krakensbane',
     themeClassName: 'song-page-krakensbane',
     cover: SongCoverKrakensbane,
+    spotifyUrl: EXTERNAL_LINKS.tracks.krakensbane.spotify,
     spotifyEmbed: EXTERNAL_LINKS.tracks.krakensbane.spotifyEmbed,
     youtubeEmbeds: [
       { src: EXTERNAL_LINKS.tracks.krakensbane.youtubeEmbed, title: 'Krakensbane video' },
@@ -169,6 +176,7 @@ when you're staring at the bottom`,
     title: 'tower',
     themeClassName: 'song-page-tower',
     cover: SongCoverTower,
+    spotifyUrl: EXTERNAL_LINKS.tracks.tower.spotify,
     spotifyEmbed: EXTERNAL_LINKS.tracks.tower.spotifyEmbed,
     youtubeEmbeds: [
       { src: EXTERNAL_LINKS.tracks.tower.youtubeEmbed, title: 'Tower' },
@@ -236,20 +244,112 @@ why's it gotta be the sixteenth card?`,
     slug: 'crescent-moon',
     title: 'crescent moon',
     themeClassName: 'song-page-crescent-moon',
-    cover: SongCoverTower,
-    hidden: true,
+    cover: SongCoverCrescentMoon,
+    spotifyUrl: EXTERNAL_LINKS.tracks.crescentMoon.spotify,
+    spotifyEmbed: EXTERNAL_LINKS.tracks.crescentMoon.spotifyEmbed,
+    bandcampEmbed: EXTERNAL_LINKS.tracks.crescentMoon.bandcampEmbed,
+    bandcampUrl: EXTERNAL_LINKS.tracks.crescentMoon.bandcamp,
+    lyrics: `stay in touch what a joke
+vultures circle in cigarette smoke
+
+fits like a veil of deceit
+four am on the backseat
+each word made of concrete
+what good’s a second chance
+
+oh crescent moon, i’m waning
+just like you 
+
+prayed for a quiet life, now i wake to silence instead
+phone don’t ring, nah, just static in my head
+
+the hiss is all consuming
+washed away on tides of sand
+very moment that i found my place
+they choose to hold out hands
+
+oh crescent moon, help me move again
+
+so leave me out of the light
+leave me out of the light
+leave me out of the light
+leave me out of the light
+leave me out of the light
+leave me out of the light
+leave me out of the light
+leave me out of the light
+leave me out of the light
+leave me out of the light
+leave me out of the light
+leave me out of the light
+leave me out
+i won’t warn you again
+
+yeah, stay away
+yeah, don’t come around
+leave me out
+yeah`,
   },
   'all-seeing-eye': {
     slug: 'all-seeing-eye',
     title: 'all seeing eye',
     themeClassName: 'song-page-all-seeing-eye',
-    cover: SongCoverTower,
-    hidden: true,
+    cover: SongCoverAllSeeingEye,
+    spotifyUrl: EXTERNAL_LINKS.tracks.allSeeingEye.spotify,
+    spotifyEmbed: EXTERNAL_LINKS.tracks.allSeeingEye.spotifyEmbed,
+    bandcampEmbed: EXTERNAL_LINKS.tracks.allSeeingEye.bandcampEmbed,
+    bandcampUrl: EXTERNAL_LINKS.tracks.allSeeingEye.bandcamp,
+    lyrics: `the boys gather 
+sat in a closed off circle
+talking curves and contours endlessly
+
+their favourite model,
+favourite site
+their favourite way of exploitation
+so blasé it fucking sickens me
+
+behind the backs
+of all their mothers sisters and their daughters 
+their friends since they were kids
+
+their coworkers, their lovers
+and strangers all the same
+yeah it makes no fucking difference
+
+and your lust will always win the war
+you wage upon yourself
+in your hand sits the world
+and everything within it
+the naughty and the nice
+i’ll know which one you choose
+
+a spell that’s cast in greek letters, hierarchies 
+and maintained by insecurity
+how can you blame anyone just for being afraid
+when you’re so fucking predatory?
+
+and your lust will always win the war
+you wage upon yourself
+in your hand sits the world
+and everything within it
+the naughty and the nice
+i’ll know which one you chose
+
+i’ll know
+i’ll know
+i’ll know which one you chose`,
   },
 }
 
-export const HOME_SONG_ORDER: SongSlug[] = ['tower', 'xxii', 'cologne', 'krakensbane']
-export const HIDDEN_SONG_ORDER: SongSlug[] = ['crescent-moon', 'all-seeing-eye']
+export const HOME_SONG_ORDER: SongSlug[] = [
+  'crescent-moon',
+  'tower',
+  'xxii',
+  'all-seeing-eye',
+  'cologne',
+  'krakensbane',
+]
+export const FATE_TRACK_ORDER: SongSlug[] = ['crescent-moon', 'tower', 'xxii', 'all-seeing-eye']
 
 export function getSongBySlug(slug: string): SongPageData | undefined {
   if (!slug) {
